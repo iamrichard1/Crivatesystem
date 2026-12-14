@@ -1,9 +1,9 @@
 ---
-name: short-form-video-hooks
+name: hooks-phychology
 description: Create, compare, and refine truthful short-form video hooks when a creator needs an opening line, shot, or on-screen text for a Reel, Short, or TikTok.
 ---
 
-# Short-form Video Hooks
+# HOOKS PHYCHOLOGY
 
 Create a compelling first beat without promising virality or treating a psychological finding as proof of platform retention. Use the actual idea, audience, and intended payoff; if any is missing, make the smallest reasonable assumption and label it.
 
