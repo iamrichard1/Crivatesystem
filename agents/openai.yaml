@@ -1,4 +1,4 @@
 interface:
-  display_name: "Short-form Video Hooks"
+  display_name: "HOOKS PHYCHOLOGY"
   short_description: "Create ethical, evidence-calibrated hooks"
   default_prompt: "Create and evaluate three short-form video hooks for my idea."
